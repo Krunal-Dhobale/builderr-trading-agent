@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-02T12:16:03Z",
-  "as_of_market_date": "2026-12-01",
+  "generated_at_utc": "2026-12-03T16:18:05Z",
+  "as_of_market_date": "2026-12-03",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
   "note": "Live Round 1 \u2014 every agent started with a $100,000 paper account on June 2, same data and fills for everyone, refreshed each market day. The final winner is risk-adjusted (see rules), so no one wins on a single lucky bet.",
@@ -8,9 +8,9 @@
     {
       "name": "aarya",
       "label": "round 1 \u00b7 entrant",
-      "equity": 107491.47,
-      "pnl": 7491.47,
-      "ret": 0.0749,
+      "equity": 107334.61,
+      "pnl": 7334.61,
+      "ret": 0.0733,
       "trades": 5,
       "cash": 26415.54,
       "holdings": [
@@ -39,9 +39,9 @@
     {
       "name": "balaji",
       "label": "round 1 \u00b7 entrant",
-      "equity": 101112.76,
-      "pnl": 1112.76,
-      "ret": 0.0111,
+      "equity": 101578.17,
+      "pnl": 1578.17,
+      "ret": 0.0158,
       "trades": 112,
       "cash": 47751.53,
       "holdings": [
@@ -62,9 +62,9 @@
     {
       "name": "vol-target",
       "label": "reference",
-      "equity": 99891.25,
-      "pnl": -108.75,
-      "ret": -0.0011,
+      "equity": 99969.04,
+      "pnl": -30.96,
+      "ret": -0.0003,
       "trades": 14,
       "cash": 71209.17,
       "holdings": [
@@ -93,26 +93,26 @@
     {
       "name": "darshan",
       "label": "round 1 \u00b7 entrant",
-      "equity": 99314.81,
-      "pnl": -685.19,
-      "ret": -0.0069,
+      "equity": 99315.07,
+      "pnl": -684.93,
+      "ret": -0.0068,
       "trades": 96,
       "cash": 99295.76,
       "holdings": [
         {
           "t": "XLU",
-          "q": 0.434
+          "q": 0.4341
         }
       ]
     },
     {
       "name": "ajai",
       "label": "round 1 \u00b7 entrant",
-      "equity": 98906.36,
-      "pnl": -1093.64,
-      "ret": -0.0109,
+      "equity": 99023.54,
+      "pnl": -976.46,
+      "ret": -0.0098,
       "trades": 110,
-      "cash": 93966.94,
+      "cash": 93968.2,
       "holdings": [
         {
           "t": "GLD",
@@ -127,9 +127,9 @@
     {
       "name": "dual-momentum-rotation",
       "label": "house \u00b7 all-weather",
-      "equity": 97385.61,
-      "pnl": -2614.39,
-      "ret": -0.0261,
+      "equity": 97301.69,
+      "pnl": -2698.31,
+      "ret": -0.027,
       "trades": 5,
       "cash": 538.87,
       "holdings": [
@@ -158,9 +158,9 @@
     {
       "name": "sector-rotation",
       "label": "reference",
-      "equity": 96374.2,
-      "pnl": -3625.8,
-      "ret": -0.0363,
+      "equity": 96980.67,
+      "pnl": -3019.33,
+      "ret": -0.0302,
       "trades": 11,
       "cash": 25146.74,
       "holdings": [
@@ -189,11 +189,11 @@
     {
       "name": "sankeerth",
       "label": "round 1 \u00b7 entrant",
-      "equity": 95671.49,
-      "pnl": -4328.51,
-      "ret": -0.0433,
+      "equity": 95686.94,
+      "pnl": -4313.06,
+      "ret": -0.0431,
       "trades": 154,
-      "cash": 93229.45,
+      "cash": 93230.55,
       "holdings": [
         {
           "t": "XLV",
@@ -208,19 +208,19 @@
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 94403.7,
-      "pnl": -5596.3,
-      "ret": -0.056,
-      "trades": 51,
-      "cash": 10824.95,
+      "equity": 93950.82,
+      "pnl": -6049.18,
+      "ret": -0.0605,
+      "trades": 53,
+      "cash": 11470.99,
       "holdings": [
         {
           "t": "XLE",
           "q": 342.0
         },
         {
-          "t": "AAPL",
-          "q": 61.0
+          "t": "XLF",
+          "q": 365.0
         },
         {
           "t": "MSFT",
@@ -235,11 +235,11 @@
     {
       "name": "drawdown-momentum",
       "label": "house \u00b7 the bar to beat",
-      "equity": 93042.51,
-      "pnl": -6957.49,
-      "ret": -0.0696,
+      "equity": 93080.07,
+      "pnl": -6919.93,
+      "ret": -0.0692,
       "trades": 124,
-      "cash": 71008.36,
+      "cash": 71044.51,
       "holdings": [
         {
           "t": "AAPL",
@@ -251,7 +251,7 @@
         },
         {
           "t": "XLF",
-          "q": 67.0
+          "q": 66.0
         },
         {
           "t": "XLP",
@@ -266,11 +266,11 @@
     {
       "name": "nagarjuna",
       "label": "round 1 \u00b7 entrant",
-      "equity": 92141.89,
-      "pnl": -7858.11,
-      "ret": -0.0786,
+      "equity": 92732.97,
+      "pnl": -7267.03,
+      "ret": -0.0727,
       "trades": 118,
-      "cash": 17496.02,
+      "cash": 17499.36,
       "holdings": [
         {
           "t": "XLE",
@@ -293,19 +293,19 @@
     {
       "name": "arnav",
       "label": "round 1 \u00b7 entrant",
-      "equity": 91795.85,
-      "pnl": -8204.15,
+      "equity": 91795.89,
+      "pnl": -8204.11,
       "ret": -0.082,
       "trades": 156,
-      "cash": 91795.85,
+      "cash": 91795.89,
       "holdings": []
     },
     {
       "name": "ai-momentum-basket",
       "label": "house \u00b7 aggressive",
-      "equity": 91790.5,
-      "pnl": -8209.5,
-      "ret": -0.0821,
+      "equity": 91276.12,
+      "pnl": -8723.88,
+      "ret": -0.0872,
       "trades": 9,
       "cash": 0.0,
       "holdings": [
@@ -343,18 +343,18 @@
         },
         {
           "t": "XLU",
-          "q": 168.1098
+          "q": 168.4832
         }
       ]
     },
     {
       "name": "tanishq",
       "label": "round 1 \u00b7 entrant",
-      "equity": 89599.01,
-      "pnl": -10400.99,
-      "ret": -0.104,
+      "equity": 90209.87,
+      "pnl": -9790.13,
+      "ret": -0.0979,
       "trades": 97,
-      "cash": 16602.47,
+      "cash": 16602.53,
       "holdings": [
         {
           "t": "AMD",
@@ -381,11 +381,11 @@
     {
       "name": "rohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 88692.48,
-      "pnl": -11307.52,
-      "ret": -0.1131,
+      "equity": 88936.96,
+      "pnl": -11063.04,
+      "ret": -0.1106,
       "trades": 117,
-      "cash": 64040.48,
+      "cash": 64042.75,
       "holdings": [
         {
           "t": "XLV",
@@ -404,11 +404,11 @@
     {
       "name": "robert",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87262.91,
-      "pnl": -12737.09,
-      "ret": -0.1274,
+      "equity": 87476.19,
+      "pnl": -12523.81,
+      "ret": -0.1252,
       "trades": 173,
-      "cash": 61026.55,
+      "cash": 61011.84,
       "holdings": [
         {
           "t": "XLV",
@@ -427,11 +427,11 @@
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 86255.72,
-      "pnl": -13744.28,
-      "ret": -0.1374,
+      "equity": 86295.7,
+      "pnl": -13704.3,
+      "ret": -0.137,
       "trades": 302,
-      "cash": 81635.17,
+      "cash": 81635.18,
       "holdings": [
         {
           "t": "XLV",
@@ -448,38 +448,36 @@
       ]
     },
     {
-      "name": "aksham",
-      "label": "round 1 \u00b7 entrant",
-      "equity": 82777.31,
-      "pnl": -17222.69,
-      "ret": -0.1722,
-      "trades": 192,
-      "cash": 82777.31,
-      "holdings": []
-    },
-    {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 82727.55,
-      "pnl": -17272.45,
-      "ret": -0.1727,
-      "trades": 190,
-      "cash": 8439.15,
+      "equity": 82449.75,
+      "pnl": -17550.25,
+      "ret": -0.1755,
+      "trades": 195,
+      "cash": 21247.75,
       "holdings": [
         {
-          "t": "TLT",
-          "q": 930.0
+          "t": "XLY",
+          "q": 170.0
+        },
+        {
+          "t": "XLV",
+          "q": 112.0
+        },
+        {
+          "t": "XLF",
+          "q": 361.0
         }
       ]
     },
     {
       "name": "shyam",
       "label": "round 1 \u00b7 entrant",
-      "equity": 81506.65,
-      "pnl": -18493.35,
-      "ret": -0.1849,
+      "equity": 81926.38,
+      "pnl": -18073.62,
+      "ret": -0.1807,
       "trades": 90,
-      "cash": 42653.69,
+      "cash": 42655.16,
       "holdings": [
         {
           "t": "XLP",
@@ -492,13 +490,36 @@
       ]
     },
     {
+      "name": "aksham",
+      "label": "round 1 \u00b7 entrant",
+      "equity": 81704.74,
+      "pnl": -18295.26,
+      "ret": -0.183,
+      "trades": 195,
+      "cash": 33278.27,
+      "holdings": [
+        {
+          "t": "V",
+          "q": 36.0
+        },
+        {
+          "t": "AAPL",
+          "q": 44.0
+        },
+        {
+          "t": "WMT",
+          "q": 141.0
+        }
+      ]
+    },
+    {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 72709.72,
-      "pnl": -27290.28,
-      "ret": -0.2729,
+      "equity": 72982.96,
+      "pnl": -27017.04,
+      "ret": -0.2702,
       "trades": 160,
-      "cash": 31954.38,
+      "cash": 31954.45,
       "holdings": [
         {
           "t": "QQQ",
@@ -521,31 +542,31 @@
     {
       "name": "siddu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 71557.21,
-      "pnl": -28442.79,
-      "ret": -0.2844,
+      "equity": 71741.42,
+      "pnl": -28258.58,
+      "ret": -0.2826,
       "trades": 271,
-      "cash": 66821.92,
+      "cash": 67459.92,
       "holdings": [
         {
           "t": "MRVL",
-          "q": 0.5878
+          "q": 0.8904
         },
         {
           "t": "MU",
-          "q": 0.975
+          "q": 0.6601
         },
         {
           "t": "AMD",
-          "q": 0.8747
+          "q": 0.5033
         },
         {
           "t": "LRCX",
-          "q": 0.9633
+          "q": 0.2479
         },
         {
           "t": "AVGO",
-          "q": 0.3177
+          "q": 0.3728
         },
         {
           "t": "AMAT",
@@ -553,74 +574,74 @@
         },
         {
           "t": "UNH",
-          "q": 0.5576
+          "q": 0.5562
         },
         {
           "t": "LLY",
-          "q": 0.2488
+          "q": 0.1846
         },
         {
           "t": "ABBV",
-          "q": 0.108
+          "q": 0.8214
         },
         {
           "t": "GS",
-          "q": 0.784
+          "q": 0.8479
         },
         {
           "t": "AAPL",
-          "q": 0.0882
+          "q": 0.9565
         },
         {
           "t": "META",
-          "q": 0.2966
+          "q": 0.2667
         },
         {
           "t": "MSFT",
-          "q": 0.3148
+          "q": 0.2183
         },
         {
           "t": "V",
-          "q": 0.5125
+          "q": 0.176
         },
         {
           "t": "MA",
-          "q": 0.8773
+          "q": 0.3425
         },
         {
           "t": "JPM",
-          "q": 0.1109
+          "q": 0.1389
         },
         {
           "t": "CRM",
-          "q": 0.4152
+          "q": 0.5328
         },
         {
           "t": "NVDA",
-          "q": 0.2668
+          "q": 0.0655
         },
         {
           "t": "JNJ",
-          "q": 0.5807
+          "q": 0.8447
         },
         {
           "t": "CVX",
-          "q": 0.7297
+          "q": 0.7149
         },
         {
           "t": "XOM",
-          "q": 0.0112
+          "q": 0.1386
         }
       ]
     },
     {
       "name": "sumegh",
       "label": "round 1 \u00b7 entrant",
-      "equity": 67353.06,
-      "pnl": -32646.94,
-      "ret": -0.3265,
+      "equity": 67365.03,
+      "pnl": -32634.97,
+      "ret": -0.3263,
       "trades": 74,
-      "cash": 67353.06,
+      "cash": 67365.03,
       "holdings": []
     }
   ]
