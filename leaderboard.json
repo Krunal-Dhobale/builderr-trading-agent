@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T11:11:17Z",
+  "generated_at_utc": "2026-12-16T06:56:15Z",
   "as_of_market_date": "2026-12-14",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -47,7 +47,7 @@
       "holdings": [
         {
           "t": "XLU",
-          "q": 0.8621
+          "q": 0.862
         }
       ]
     },
@@ -96,11 +96,11 @@
     {
       "name": "vol-target",
       "label": "reference",
-      "equity": 98494.87,
-      "pnl": -1505.13,
+      "equity": 98494.88,
+      "pnl": -1505.12,
       "ret": -0.0151,
       "trades": 14,
-      "cash": 71209.17,
+      "cash": 71209.18,
       "holdings": [
         {
           "t": "SPY",
@@ -272,11 +272,11 @@
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 89524.32,
-      "pnl": -10475.68,
+      "equity": 89524.33,
+      "pnl": -10475.67,
       "ret": -0.1048,
       "trades": 55,
-      "cash": 12321.98,
+      "cash": 12321.99,
       "holdings": [
         {
           "t": "AAPL",
@@ -299,11 +299,11 @@
     {
       "name": "rohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 88019.51,
-      "pnl": -11980.49,
+      "equity": 88019.52,
+      "pnl": -11980.48,
       "ret": -0.1198,
       "trades": 119,
-      "cash": 65015.61,
+      "cash": 65015.62,
       "holdings": [
         {
           "t": "XLP",
@@ -440,11 +440,11 @@
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 84511.34,
-      "pnl": -15488.66,
+      "equity": 84511.38,
+      "pnl": -15488.62,
       "ret": -0.1549,
       "trades": 202,
-      "cash": 8429.19,
+      "cash": 8429.23,
       "holdings": [
         {
           "t": "TLT",
@@ -474,8 +474,8 @@
     {
       "name": "siddu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 71503.19,
-      "pnl": -28496.81,
+      "equity": 71503.18,
+      "pnl": -28496.82,
       "ret": -0.285,
       "trades": 271,
       "cash": 67459.92,
