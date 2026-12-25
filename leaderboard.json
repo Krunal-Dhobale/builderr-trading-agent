@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T23:56:33Z",
+  "generated_at_utc": "2026-12-25T19:36:05Z",
   "as_of_market_date": "2026-12-24",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -43,7 +43,7 @@
       "pnl": 249.44,
       "ret": 0.0025,
       "trades": 15,
-      "cash": 71291.73,
+      "cash": 71291.74,
       "holdings": [
         {
           "t": "SPY",
@@ -97,15 +97,15 @@
     {
       "name": "darshan",
       "label": "round 1 \u00b7 entrant",
-      "equity": 99338.65,
-      "pnl": -661.35,
+      "equity": 99338.64,
+      "pnl": -661.36,
       "ret": -0.0066,
       "trades": 96,
       "cash": 99312.79,
       "holdings": [
         {
           "t": "XLU",
-          "q": 0.5919
+          "q": 0.5918
         }
       ]
     },
@@ -185,8 +185,8 @@
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 93826.56,
-      "pnl": -6173.44,
+      "equity": 93826.55,
+      "pnl": -6173.45,
       "ret": -0.0617,
       "trades": 57,
       "cash": 12197.07,
@@ -212,11 +212,11 @@
     {
       "name": "drawdown-momentum",
       "label": "house \u00b7 the bar to beat",
-      "equity": 93578.47,
-      "pnl": -6421.53,
+      "equity": 93578.46,
+      "pnl": -6421.54,
       "ret": -0.0642,
       "trades": 138,
-      "cash": 73086.58,
+      "cash": 73086.57,
       "holdings": [
         {
           "t": "XLRE",
@@ -274,11 +274,11 @@
     {
       "name": "nagarjuna",
       "label": "round 1 \u00b7 entrant",
-      "equity": 92254.0,
-      "pnl": -7746.0,
+      "equity": 92253.99,
+      "pnl": -7746.01,
       "ret": -0.0775,
       "trades": 119,
-      "cash": 15902.74,
+      "cash": 15902.73,
       "holdings": [
         {
           "t": "XLE",
@@ -314,7 +314,7 @@
       "equity": 91274.92,
       "pnl": -8725.08,
       "ret": -0.0873,
-      "trades": 14,
+      "trades": 13,
       "cash": 5543.96,
       "holdings": [
         {
@@ -354,11 +354,11 @@
     {
       "name": "tanishq",
       "label": "round 1 \u00b7 entrant",
-      "equity": 89609.92,
-      "pnl": -10390.08,
+      "equity": 89609.93,
+      "pnl": -10390.07,
       "ret": -0.1039,
       "trades": 97,
-      "cash": 16463.61,
+      "cash": 16463.62,
       "holdings": [
         {
           "t": "AMD",
@@ -395,8 +395,8 @@
     {
       "name": "robert",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87826.96,
-      "pnl": -12173.04,
+      "equity": 87826.95,
+      "pnl": -12173.05,
       "ret": -0.1217,
       "trades": 185,
       "cash": 61166.0,
@@ -418,11 +418,11 @@
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 86088.63,
-      "pnl": -13911.37,
+      "equity": 86088.62,
+      "pnl": -13911.38,
       "ret": -0.1391,
       "trades": 316,
-      "cash": 81743.18,
+      "cash": 81743.17,
       "holdings": [
         {
           "t": "XLV",
@@ -437,11 +437,11 @@
     {
       "name": "aksham",
       "label": "round 1 \u00b7 entrant",
-      "equity": 86059.33,
-      "pnl": -13940.67,
-      "ret": -0.1394,
+      "equity": 86050.69,
+      "pnl": -13949.31,
+      "ret": -0.1395,
       "trades": 177,
-      "cash": 29198.25,
+      "cash": 29189.6,
       "holdings": [
         {
           "t": "V",
@@ -487,11 +487,11 @@
     {
       "name": "shyam",
       "label": "round 1 \u00b7 entrant",
-      "equity": 81455.46,
-      "pnl": -18544.54,
+      "equity": 81455.45,
+      "pnl": -18544.55,
       "ret": -0.1854,
       "trades": 90,
-      "cash": 42703.13,
+      "cash": 42703.12,
       "holdings": [
         {
           "t": "XLP",
@@ -533,9 +533,9 @@
     {
       "name": "siddu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 72323.09,
-      "pnl": -27676.91,
-      "ret": -0.2768,
+      "equity": 72283.25,
+      "pnl": -27716.75,
+      "ret": -0.2772,
       "trades": 278,
       "cash": 0.0,
       "holdings": [
@@ -597,7 +597,7 @@
         },
         {
           "t": "MA",
-          "q": 13.4221
+          "q": 13.364
         },
         {
           "t": "JPM",
