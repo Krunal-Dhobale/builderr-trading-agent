@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T19:36:05Z",
+  "generated_at_utc": "2026-12-25T23:43:56Z",
   "as_of_market_date": "2026-12-24",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -43,7 +43,7 @@
       "pnl": 249.44,
       "ret": 0.0025,
       "trades": 15,
-      "cash": 71291.74,
+      "cash": 71291.73,
       "holdings": [
         {
           "t": "SPY",
@@ -97,15 +97,15 @@
     {
       "name": "darshan",
       "label": "round 1 \u00b7 entrant",
-      "equity": 99338.64,
-      "pnl": -661.36,
+      "equity": 99338.65,
+      "pnl": -661.35,
       "ret": -0.0066,
       "trades": 96,
       "cash": 99312.79,
       "holdings": [
         {
           "t": "XLU",
-          "q": 0.5918
+          "q": 0.5919
         }
       ]
     },
@@ -347,7 +347,7 @@
         },
         {
           "t": "XLU",
-          "q": 164.8543
+          "q": 164.8542
         }
       ]
     },
@@ -399,7 +399,7 @@
       "pnl": -12173.05,
       "ret": -0.1217,
       "trades": 185,
-      "cash": 61166.0,
+      "cash": 61165.99,
       "holdings": [
         {
           "t": "XLV",
@@ -437,8 +437,8 @@
     {
       "name": "aksham",
       "label": "round 1 \u00b7 entrant",
-      "equity": 86050.69,
-      "pnl": -13949.31,
+      "equity": 86050.68,
+      "pnl": -13949.32,
       "ret": -0.1395,
       "trades": 177,
       "cash": 29189.6,
@@ -460,11 +460,11 @@
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 84762.64,
-      "pnl": -15237.36,
+      "equity": 84762.62,
+      "pnl": -15237.38,
       "ret": -0.1524,
       "trades": 228,
-      "cash": 6811.55,
+      "cash": 6811.53,
       "holdings": [
         {
           "t": "XLY",
@@ -487,11 +487,11 @@
     {
       "name": "shyam",
       "label": "round 1 \u00b7 entrant",
-      "equity": 81455.45,
-      "pnl": -18544.55,
+      "equity": 81455.46,
+      "pnl": -18544.54,
       "ret": -0.1854,
       "trades": 90,
-      "cash": 42703.12,
+      "cash": 42703.13,
       "holdings": [
         {
           "t": "XLP",
